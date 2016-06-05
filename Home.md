@@ -20,7 +20,7 @@ Server:(opzionale)*
 *Se non hai un Raspberry PI e non vuoi procurartelo è possibile usare i server cloud di Blynk, questo però diminuirà la sicurezza del sistema, in quanto Arduino e Esp8266 comunicano in chiaro con il server.
 
 Caratteristiche unità principale : Calendario completo di gestione dell'ora solare / legale Sincronizzazione data / ora automatica tramite internet o impostazione manuale. Download previsioni meteo per 4 giorni Restituzione previsioni temperature massime e minime e vento primo giorno Icone meteo cambiano secondo giorno / notte Impostazione timer attivazione / spegnimento Impostazione avvio rapido Controllo touch Restituzione temperatura e umidità interna e esterna(quando pronto il modulo esterno) Visualizzazione e impostazione unità esterna. Controllabile e monitorabile tramite app Blynk disponibile per Android e IOS (scansionsionare l'immagine blynkbarcode.png con l'app Blynk per scaricare il progetto)
-
+-----
 /ENGLISH/
 
 Jarvis is an IoT system that includes a main unit, an outdoor unit and an optional server. The main unit is a smart thermostat can communicate with the server and the external unit, it can download weather forecasts from wunderground.com site and is controllable via Blynk for Android and iOS. The outdoor unit will have supplied a temperature sensor, a humidity and a solenoid valve to control irrigation of the garden.
