@@ -5,7 +5,7 @@ Sketch (.ino) - Arduino IDE 1.6.5 r5 [download](http://arduino.cc/download_handl
 Nextion graphic (.HMI) - Nextion editor v032 [download](http://7i7i8x.com1.z0.glb.clouddn.com/nextion-setup-v032.exe)
 
 
-
+----
 
 The project is succesfully compiled with those software:
 
